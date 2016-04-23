@@ -12,6 +12,7 @@ To run the MapReduce job:
 
 For further information on Dubo Cluster:
 https://wikis.nyu.edu/display/NYUHPC/Clusters+-+Dumbo
+
 MapReduce tutorial:
 https://wikis.nyu.edu/display/NYUHPC/Big+Data+Tutorial+1%3A+MapReduce
 ### Getting results back from outside campus
